@@ -1,0 +1,1 @@
+# junior-qa-tester-task
